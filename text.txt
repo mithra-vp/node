@@ -1,0 +1,13 @@
+access the whole specific details parse cheyth idkamm
+
+coremodules====automatically create when installing the node
+
+create  a modules for own=====localmodules
+
+========third party modules=========
+external  package aaytt install     npm(node package manager)
+
+express ==web framework
+mongoose= mongodb dom
+axios = https request
+npm install express
